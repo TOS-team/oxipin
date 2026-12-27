@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="oxipin">
+  <title>oxipin</title>
+  <rect width="256" height="256" rx="56" fill="#1C1917"/>
+  <path fill="#F97316" d="M44 86h30l42 42l-42 42h-30l42 -42z"/>
+  <path fill="#FAFAF9" d="M124 128a44 44 0 1 1 88 0a44 44 0 1 1 -88 0zM142 128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z"/>
+  <path fill="#FAFAF9" d="M161.5 128h13v28h-13z"/>
+</svg>

@@ -1,6 +1,6 @@
 # oxipin
 
-<picture>
+<picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo/oxipin-logo-dark.svg">
   <img src="assets/logo/oxipin-logo.svg" alt="oxipin" width="360">
 </picture>
